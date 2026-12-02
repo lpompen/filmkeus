@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Filmkeus">
+  <meta name="theme-color" content="#1b1b2f">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="icon" sizes="512x512" href="assets/icon-512.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>Filmkeus</title>
+</head>
+<body>
+  <nav id="nav" aria-label="Schermen" hidden>
+    <button type="button" data-screen="wall">Fotowand</button>
+    <button type="button" data-screen="choose">Keuze</button>
+    <button type="button" data-screen="tonight">Vanavond</button>
+    <button type="button" data-screen="list">Kijklijst</button>
+    <button type="button" data-screen="settings">Instellingen</button>
+  </nav>
+  <p id="status" role="status" hidden></p>
+  <main id="main"></main>
+  <noscript>Filmkeus heeft JavaScript nodig.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
